@@ -35,7 +35,7 @@ Costs add up one run per job. The billing job ran three times on most models, so
 
 On Dec 21 I priced the check step, because having Opus write the whole test script turned out to be expensive.
 
-- **Opus writes the script:** 62 cents on the small example in this kit, and $1.85 on the study's billing job, which Opus builds from start to finish for about $1.62. It did catch the double rounding described below.
+- **Opus writes the script:** 69 cents on the small example in this kit, and $1.85 on the study's billing job, which Opus builds from start to finish for about $1.62. It did catch the double rounding described below.
 - **Opus only reads the spec and lists cases:** 10 cents on the small example and 14 cents on the study's billing spec, on a clean Pi install.
 - **DeepSeek writes the script from that list:** 0.6 cents. I tried its script on two correct builds and seven broken ones, and it got all nine right. That's one job, so test yours.
 - **It doesn't catch everything.** On the study's billing spec, two of six quick reads by Opus pointed out that the formula rounds twice and can be a cent off.
