@@ -1,0 +1,32 @@
+{
+  "providers": {
+    "openrouter": {
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": { "input": 0.034, "output": 0.6, "cacheRead": 0.0165, "cacheWrite": 0.034 },
+          "compat": {
+            "openRouterRouting": { "data_collection": "deny", "allow_fallbacks": true }
+          }
+        },
+        {
+          "id": "mistralai/mistral-5-flash",
+          "name": "Mistral 5 Flash",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": { "input": 0.084, "output": 0.24, "cacheRead": 0.01, "cacheWrite": 0.084 },
+          "compat": {
+            "openRouterRouting": { "data_collection": "deny", "allow_fallbacks": true }
+          }
+        }
+      ]
+    }
+  }
+}
