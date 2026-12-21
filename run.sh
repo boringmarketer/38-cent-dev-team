@@ -35,7 +35,7 @@ START=$(date +%s)
 cd "$PROJECT" || exit 2
 perl -e 'alarm shift; exec @ARGV' $((MINUTES * 60)) \
   pi -p --mode json --no-mcp --model "$MODEL" --thinking high --session "$LOG" \
-  "$(cat "$KIT/prompts/2-build.md")" </dev/null >"$LOG.out" 2>&1
+  "$(cat "$KIT/prompts/3-build.md")" </dev/null >"$LOG.out" 2>&1
 STATUS=$?
 SECONDS_TAKEN=$(( $(date +%s) - START ))
 [ $STATUS -eq 0 ] || echo "Pi stopped early (exit $STATUS). Details: $LOG.out"
