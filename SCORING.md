@@ -39,3 +39,10 @@ On Dec 21 I priced the check step, because having Opus write the whole test scri
 - **Opus only reads the spec and lists cases:** 10 cents on the small example and 14 cents on the study's billing spec, on a clean Pi install.
 - **DeepSeek writes the script from that list:** 0.6 cents. I tried its script on two correct builds and seven broken ones, and it got all nine right. That's one job, so test yours.
 - **It doesn't catch everything.** On the study's billing spec, two of six quick reads by Opus pointed out that the formula rounds twice and can be a cent off.
+
+I also spent the price of one Opus flight game ($3.17) on DeepSeek flight games: same prompt, 10 minutes a try, every run counted.
+
+- **69 tries, 63 passed** the same five checks as the Opus game. The last run took the total to $3.23.
+- **The six that failed:** two never drew the scene properly, one had a stuck autopilot button, one threw errors, and two never produced a game.
+- **They weren't clean, separate tries.** The runs sat in neighbouring folders. At least 13 opened another run's game file, and more than half used shared test scripts. No two games share more than about 11% of their longer lines.
+- **One game failed at first and passed on a second look.** I checked five failures again after the runs finished, because the machine had been busy. The other four failed again.
